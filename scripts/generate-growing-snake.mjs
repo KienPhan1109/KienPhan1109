@@ -10,9 +10,9 @@ const MAX_LEN = 26;
 const CELL = 12;
 const GAP = 3;
 const STEP = CELL + GAP;
-const PAD_X = 10;
-const PAD_TOP = 10;
-const PAD_BOTTOM = 10;
+const PAD_X = 24;
+const PAD_TOP = 34;
+const PAD_BOTTOM = 36;
 
 // ============================================================================
 // 1. Fetch real GitHub contribution calendar (GraphQL with Token, or public HTML)
@@ -371,18 +371,30 @@ function interpolateHex(hexA, hexB, t) {
 // ============================================================================
 const THEMES = {
   dark: {
-    levels: ["#1F242D", "#5A5A66", "#9A9AA6", "#D8D8E0", "#FFFFFF"],
+    bg: "#09090B",
+    border: "#27272A",
+    topRim: "#FFFFFF",
+    textMuted: "#A1A1AA",
+    levels: ["#1F2128", "#636372", "#9D9DAC", "#DCDCE6", "#FFFFFF"],
     snakeHead: "#FFFFFF",
-    snakeTail: "#A1A1AA",
+    snakeTail: "#B8B8C4",
     headEye: "#09090B",
-    headGlow: "rgba(255,255,255,0.65)",
+    progressTrack: "#22222A",
+    progressFill: "#FFFFFF",
+    headGlow: "rgba(255,255,255,0.7)",
   },
   light: {
-    levels: ["#EBEDF0", "#B4B4BE", "#787885", "#3F3F46", "#09090B"],
+    bg: "#FFFFFF",
+    border: "#E4E4E7",
+    topRim: "#18181B",
+    textMuted: "#71717A",
+    levels: ["#F1F2F6", "#B8B8C4", "#7C7C8A", "#3F3F46", "#09090B"],
     snakeHead: "#09090B",
-    snakeTail: "#71717A",
+    snakeTail: "#6B6B78",
     headEye: "#FFFFFF",
-    headGlow: "rgba(9,9,11,0.22)",
+    progressTrack: "#E4E4E7",
+    progressFill: "#09090B",
+    headGlow: "rgba(9,9,11,0.25)",
   },
 };
 
@@ -397,7 +409,11 @@ function renderSVG(themeName, grid, cols, sim) {
   const totalTicks = sim.frames.length - 1;
   const durationSec = Math.max(12, Math.min(34, (totalTicks * 0.095))).toFixed(1);
 
-  const cssParts = [];
+  const cssParts = [
+    `.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}`,
+    `@keyframes prog{0%{transform:scaleX(0)}96%{transform:scaleX(1)}100%{transform:scaleX(1)}}`,
+    `.prog-bar{transform-origin:${PAD_X}px 0;animation:prog ${durationSec}s linear infinite}`,
+  ];
 
   // Cell rects & eat animations
   const cellEls = [];
@@ -458,12 +474,44 @@ function renderSVG(themeName, grid, cols, sim) {
     }
   }
 
+  const footerY = PAD_TOP + gridH + 22;
+  const legendStartX = width - PAD_X - 118;
+
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none">
   <defs>
+    <linearGradient id="rim" x1="0" y1="0" x2="${width}" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="${th.border}" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="${th.topRim}" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="${th.border}" stop-opacity="0.2"/>
+    </linearGradient>
     <style>${cssParts.join("")}</style>
   </defs>
+
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${th.bg}" stroke="${th.border}" stroke-width="1"/>
+  <line x1="12" y1="0.75" x2="${width - 12}" y2="0.75" stroke="url(#rim)" stroke-width="1"/>
+
+  <!-- Top-right stats only (top-left title removed) -->
+  <text x="${width - PAD_X}" y="21" text-anchor="end" class="mono" font-size="10" fill="${th.textMuted}">len ${START_LEN} → ${sim.finalLen} · ${sim.eatenCount} active days</text>
+
+  <!-- Contribution grid -->
   <g>${cellEls.join("")}</g>
+
+  <!-- Growing animated snake -->
   <g>${segEls.join("")}</g>
+
+  <!-- Footer progress bar & monochrome legend -->
+  <rect x="${PAD_X}" y="${footerY - 6}" width="180" height="3" rx="1.5" fill="${th.progressTrack}"/>
+  <rect class="prog-bar" x="${PAD_X}" y="${footerY - 6}" width="180" height="3" rx="1.5" fill="${th.progressFill}"/>
+  <text x="${PAD_X + 190}" y="${footerY - 1.5}" class="mono" font-size="9.5" fill="${th.textMuted}">@${USERNAME}</text>
+
+  <text x="${legendStartX - 8}" y="${footerY - 1.5}" text-anchor="end" class="mono" font-size="9.5" fill="${th.textMuted}">Less</text>
+  ${th.levels
+    .map(
+      (c, idx) =>
+        `<rect x="${legendStartX + idx * 14}" y="${footerY - 10}" width="10" height="10" rx="2" fill="${c}" stroke="${th.border}" stroke-width="0.5"/>`
+    )
+    .join("")}
+  <text x="${legendStartX + 76}" y="${footerY - 1.5}" class="mono" font-size="9.5" fill="${th.textMuted}">More</text>
 </svg>
 `;
 }
