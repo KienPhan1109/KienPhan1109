@@ -3,9 +3,9 @@
 # Phan Trung Kien
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,nodejs,ts,js,go,react,vite,postgres,mysql,redis,rabbitmq,prisma,docker,nginx,cloudflare,githubactions,git&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,nodejs,ts,js,go,react,vite,postgres,mysql,redis,rabbitmq,prisma,docker,nginx,cloudflare,githubactions,git&perline=9&theme=light" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,js,go,react,vite,postgres,mysql,redis,rabbitmq,prisma,docker,nginx,cloudflare,githubactions,git&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cjs%2Cgo%2Creact%2Cvite%2Cpostgres%2Cmysql%2Credis%2Crabbitmq%2Cprisma%2Cdocker%2Cnginx%2Ccloudflare%2Cgithubactions%2Cgit&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cjs%2Cgo%2Creact%2Cvite%2Cpostgres%2Cmysql%2Credis%2Crabbitmq%2Cprisma%2Cdocker%2Cnginx%2Ccloudflare%2Cgithubactions%2Cgit&perline=9&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cjs%2Cgo%2Creact%2Cvite%2Cpostgres%2Cmysql%2Credis%2Crabbitmq%2Cprisma%2Cdocker%2Cnginx%2Ccloudflare%2Cgithubactions%2Cgit&perline=9&theme=dark" />
 </picture>
 
 </div>
