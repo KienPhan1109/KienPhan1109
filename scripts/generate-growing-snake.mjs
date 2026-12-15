@@ -10,9 +10,9 @@ const MAX_LEN = 26;
 const CELL = 12;
 const GAP = 3;
 const STEP = CELL + GAP;
-const PAD_X = 24;
-const PAD_TOP = 38;
-const PAD_BOTTOM = 36;
+const PAD_X = 10;
+const PAD_TOP = 10;
+const PAD_BOTTOM = 10;
 
 // ============================================================================
 // 1. Fetch real GitHub contribution calendar (GraphQL with Token, or public HTML)
@@ -371,31 +371,17 @@ function interpolateHex(hexA, hexB, t) {
 // ============================================================================
 const THEMES = {
   dark: {
-    bg: "#09090B",
-    border: "#27272A",
-    topRim: "#FAFAFA",
-    textPrimary: "#E4E4E7",
-    textMuted: "#71717A",
-    levels: ["#16161B", "#3F3F46", "#71717A", "#A1A1AA", "#FAFAFA"],
+    levels: ["#1F242D", "#5A5A66", "#9A9AA6", "#D8D8E0", "#FFFFFF"],
     snakeHead: "#FFFFFF",
-    snakeTail: "#52525B",
+    snakeTail: "#A1A1AA",
     headEye: "#09090B",
-    progressTrack: "#18181B",
-    progressFill: "#FAFAFA",
-    headGlow: "rgba(255,255,255,0.45)",
+    headGlow: "rgba(255,255,255,0.65)",
   },
   light: {
-    bg: "#FFFFFF",
-    border: "#E4E4E7",
-    topRim: "#18181B",
-    textPrimary: "#18181B",
-    textMuted: "#71717A",
-    levels: ["#F4F4F5", "#D4D4D8", "#A1A1AA", "#52525B", "#09090B"],
+    levels: ["#EBEDF0", "#B4B4BE", "#787885", "#3F3F46", "#09090B"],
     snakeHead: "#09090B",
-    snakeTail: "#A1A1AA",
+    snakeTail: "#71717A",
     headEye: "#FFFFFF",
-    progressTrack: "#F4F4F5",
-    progressFill: "#09090B",
     headGlow: "rgba(9,9,11,0.22)",
   },
 };
@@ -411,11 +397,7 @@ function renderSVG(themeName, grid, cols, sim) {
   const totalTicks = sim.frames.length - 1;
   const durationSec = Math.max(12, Math.min(34, (totalTicks * 0.095))).toFixed(1);
 
-  const cssParts = [
-    `.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}`,
-    `@keyframes prog{0%{transform:scaleX(0)}96%{transform:scaleX(1)}100%{transform:scaleX(1)}}`,
-    `.prog-bar{transform-origin:${PAD_X}px 0;animation:prog ${durationSec}s linear infinite}`,
-  ];
+  const cssParts = [];
 
   // Cell rects & eat animations
   const cellEls = [];
@@ -456,14 +438,14 @@ function renderSVG(themeName, grid, cols, sim) {
 
     const ratio = sim.finalLen > 1 ? i / (sim.finalLen - 1) : 0;
     const color = interpolateHex(th.snakeHead, th.snakeTail, ratio);
-    const size = i === 0 ? CELL : Math.max(6.4, CELL - ratio * 4.8);
+    const size = i === 0 ? CELL : Math.max(7.2, CELL - ratio * 4.2);
     const offset = ((CELL - size) / 2).toFixed(2);
     const radius = (size * 0.32).toFixed(2);
 
     if (i === 0) {
       segEls.push(
         `<g style="animation:s0 ${durationSec}s linear infinite">` +
-          `<rect x="-1" y="-1" width="${CELL + 2}" height="${CELL + 2}" rx="4" fill="${th.headGlow}"/>` +
+          `<rect x="-1.5" y="-1.5" width="${CELL + 3}" height="${CELL + 3}" rx="4.5" fill="${th.headGlow}"/>` +
           `<rect x="0" y="0" width="${CELL}" height="${CELL}" rx="3.5" fill="${color}"/>` +
           `<circle cx="4.2" cy="4.4" r="1.15" fill="${th.headEye}"/>` +
           `<circle cx="7.8" cy="4.4" r="1.15" fill="${th.headEye}"/>` +
@@ -476,45 +458,12 @@ function renderSVG(themeName, grid, cols, sim) {
     }
   }
 
-  const footerY = PAD_TOP + gridH + 22;
-  const legendStartX = width - PAD_X - 118;
-
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none">
   <defs>
-    <linearGradient id="rim" x1="0" y1="0" x2="${width}" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="${th.border}" stop-opacity="0.2"/>
-      <stop offset="50%" stop-color="${th.topRim}" stop-opacity="0.55"/>
-      <stop offset="100%" stop-color="${th.border}" stop-opacity="0.2"/>
-    </linearGradient>
     <style>${cssParts.join("")}</style>
   </defs>
-
-  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${th.bg}" stroke="${th.border}" stroke-width="1"/>
-  <line x1="12" y1="0.75" x2="${width - 12}" y2="0.75" stroke="url(#rim)" stroke-width="1"/>
-
-  <!-- Header metadata -->
-  <text x="${PAD_X}" y="23" class="mono" font-size="10" font-weight="600" letter-spacing="0.06em" fill="${th.textPrimary}">GROWING SNAKE · VERCEL MONOCHROME</text>
-  <text x="${width - PAD_X}" y="23" text-anchor="end" class="mono" font-size="10" fill="${th.textMuted}">len ${START_LEN} → ${sim.finalLen} · ${sim.eatenCount} active days</text>
-
-  <!-- Contribution grid -->
   <g>${cellEls.join("")}</g>
-
-  <!-- Growing animated snake -->
   <g>${segEls.join("")}</g>
-
-  <!-- Footer progress bar & monochrome legend -->
-  <rect x="${PAD_X}" y="${footerY - 6}" width="180" height="3" rx="1.5" fill="${th.progressTrack}"/>
-  <rect class="prog-bar" x="${PAD_X}" y="${footerY - 6}" width="180" height="3" rx="1.5" fill="${th.progressFill}"/>
-  <text x="${PAD_X + 190}" y="${footerY - 1.5}" class="mono" font-size="9.5" fill="${th.textMuted}">@${USERNAME}</text>
-
-  <text x="${legendStartX - 8}" y="${footerY - 1.5}" text-anchor="end" class="mono" font-size="9.5" fill="${th.textMuted}">Less</text>
-  ${th.levels
-    .map(
-      (c, idx) =>
-        `<rect x="${legendStartX + idx * 14}" y="${footerY - 10}" width="10" height="10" rx="2" fill="${c}" stroke="${th.border}" stroke-width="0.5"/>`
-    )
-    .join("")}
-  <text x="${legendStartX + 76}" y="${footerY - 1.5}" class="mono" font-size="9.5" fill="${th.textMuted}">More</text>
 </svg>
 `;
 }
