@@ -21,9 +21,9 @@ Junior Software Engineering student at **PTIT (HCMC Campus)** focused on designi
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-snake-dark.svg?v=4" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-snake-light.svg?v=4" />
-  <img alt="Growing Contribution Snake" src="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-snake-dark.svg?v=4" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-snake-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-snake-light.svg?v=5" />
+  <img alt="Growing Contribution Snake" src="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-snake-dark.svg?v=5" width="100%" />
 </picture>
 
 </div>

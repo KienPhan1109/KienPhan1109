@@ -373,27 +373,27 @@ const THEMES = {
   dark: {
     bg: "#09090B",
     border: "#27272A",
-    topRim: "#FFFFFF",
+    topRim: "#4ADE80",
     textMuted: "#A1A1AA",
-    levels: ["#1F2128", "#636372", "#9D9DAC", "#DCDCE6", "#FFFFFF"],
+    levels: ["#1B1F27", "#166534", "#22C55E", "#4ADE80", "#86EFAC"],
     snakeHead: "#FFFFFF",
-    snakeTail: "#B8B8C4",
+    snakeTail: "#D4D4D8",
     headEye: "#09090B",
-    progressTrack: "#22222A",
-    progressFill: "#FFFFFF",
-    headGlow: "rgba(255,255,255,0.7)",
+    progressTrack: "#1F242D",
+    progressFill: "#4ADE80",
+    headGlow: "rgba(255,255,255,0.75)",
   },
   light: {
     bg: "#FFFFFF",
     border: "#E4E4E7",
-    topRim: "#18181B",
+    topRim: "#16A34A",
     textMuted: "#71717A",
-    levels: ["#F1F2F6", "#B8B8C4", "#7C7C8A", "#3F3F46", "#09090B"],
+    levels: ["#EBEDF0", "#86EFAC", "#4ADE80", "#22C55E", "#15803D"],
     snakeHead: "#09090B",
-    snakeTail: "#6B6B78",
+    snakeTail: "#52525B",
     headEye: "#FFFFFF",
     progressTrack: "#E4E4E7",
-    progressFill: "#09090B",
+    progressFill: "#16A34A",
     headGlow: "rgba(9,9,11,0.25)",
   },
 };
@@ -490,8 +490,8 @@ function renderSVG(themeName, grid, cols, sim) {
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${th.bg}" stroke="${th.border}" stroke-width="1"/>
   <line x1="12" y1="0.75" x2="${width - 12}" y2="0.75" stroke="url(#rim)" stroke-width="1"/>
 
-  <!-- Top-right stats only (top-left title removed) -->
-  <text x="${width - PAD_X}" y="21" text-anchor="end" class="mono" font-size="10" fill="${th.textMuted}">len ${START_LEN} → ${sim.finalLen} · ${sim.eatenCount} active days</text>
+  <!-- Top-right active days only -->
+  <text x="${width - PAD_X}" y="21" text-anchor="end" class="mono" font-size="10" fill="${th.textMuted}">${sim.eatenCount} active days</text>
 
   <!-- Contribution grid -->
   <g>${cellEls.join("")}</g>
