@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="92" viewBox="0 0 850 92" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="202.5" height="91" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+    <text x="18" y="34" class="sans" font-size="22" font-weight="800" letter-spacing="-0.02em" fill="#09090B">9+ Services</text>
+    <text x="18" y="56" class="sans" font-size="11.5" font-weight="500" fill="#52525B">Spring Boot &amp; Polyglot</text>
+    <text x="18" y="74" class="mono" font-size="10" fill="#71717A">6 PG16 schemas · Docker</text>
+  </g>
+
+  <g transform="translate(215.5, 0)">
+    <rect x="0.5" y="0.5" width="202.5" height="91" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+    <text x="18" y="34" class="sans" font-size="22" font-weight="800" letter-spacing="-0.02em" fill="#0284C7">&lt; 10ms</text>
+    <text x="18" y="56" class="sans" font-size="11.5" font-weight="500" fill="#52525B">Redis Hash + LWW Lua</text>
+    <text x="18" y="74" class="mono" font-size="10" fill="#71717A">O(1) TTL · 0% dup submit</text>
+  </g>
+
+  <g transform="translate(431, 0)">
+    <rect x="0.5" y="0.5" width="202.5" height="91" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+    <text x="18" y="34" class="sans" font-size="22" font-weight="800" letter-spacing="-0.02em" fill="#09090B">Edge Live</text>
+    <text x="18" y="56" class="sans" font-size="11.5" font-weight="500" fill="#52525B">Vite 8 SSR Prerender</text>
+    <text x="18" y="74" class="mono" font-size="10" fill="#71717A">fitconnection.com.vn</text>
+  </g>
+
+  <g transform="translate(646.5, 0)">
+    <rect x="0.5" y="0.5" width="203" height="91" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1" />
+    <text x="18" y="34" class="sans" font-size="22" font-weight="800" letter-spacing="-0.02em" fill="#4F46E5">Top 16</text>
+    <text x="18" y="56" class="sans" font-size="11.5" font-weight="500" fill="#52525B">Khoi Nguyen 2026</text>
+    <text x="18" y="74" class="mono" font-size="10" fill="#71717A">PTIT × Rikkei Education</text>
+  </g>
+</svg>
