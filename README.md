@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Hi, I'm Kien Phan" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.png" />
+    <img src="./assets/banner.png" alt="Hi, I'm Kien Phan" width="100%" />
+  </picture>
 </div>
 
 ### About me
@@ -7,7 +11,11 @@
 <table>
   <tr>
     <td width="300" align="center" valign="middle">
-      <img src="./assets/about.png" alt="Kien Phan" width="100%" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/about.png" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.png" />
+        <img src="./assets/about.png" alt="Kien Phan" width="100%" />
+      </picture>
     </td>
     <td width="652" valign="middle">
 
@@ -52,14 +60,14 @@
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" title="Spring Boot" alt="Spring Boot" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="52" height="52" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/fastify/FFFFFF" title="Fastify" alt="Fastify" width="48" height="48" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/prisma/FFFFFF" title="Prisma" alt="Prisma" width="48" height="48" />&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/fastify/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/fastify/09090B" /><img src="https://cdn.simpleicons.org/fastify/FFFFFF" title="Fastify" alt="Fastify" width="48" height="48" /></picture>&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/prisma/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/prisma/09090B" /><img src="https://cdn.simpleicons.org/prisma/FFFFFF" title="Prisma" alt="Prisma" width="48" height="48" /></picture>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" title="Redis" alt="Redis" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" title="RabbitMQ" alt="RabbitMQ" width="52" height="52" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" title="Apache Kafka" alt="Apache Kafka" width="48" height="48" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apachekafka/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/apachekafka/09090B" /><img src="https://cdn.simpleicons.org/apachekafka/FFFFFF" title="Apache Kafka" alt="Apache Kafka" width="48" height="48" /></picture>
 </p>
 
 #### DevTools & IDEs
@@ -67,7 +75,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" alt="Git" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="52" height="52" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/gradle/FFFFFF" title="Gradle" alt="Gradle" width="48" height="48" />&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gradle/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/gradle/09090B" /><img src="https://cdn.simpleicons.org/gradle/FFFFFF" title="Gradle" alt="Gradle" width="48" height="48" /></picture>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" title="Postman" alt="Postman" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" title="JUnit" alt="JUnit" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" title="Swagger / OpenAPI" alt="Swagger" width="52" height="52" />&nbsp;&nbsp;&nbsp;
@@ -85,9 +93,9 @@
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" title="Cloudflare" alt="Cloudflare" width="52" height="52" />&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" title="Nginx" alt="Nginx" width="52" height="52" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" title="GitHub" alt="GitHub" width="48" height="48" />&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/09090B" /><img src="https://cdn.simpleicons.org/github/FFFFFF" title="GitHub" alt="GitHub" width="48" height="48" /></picture>&nbsp;&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" title="GitLab" alt="GitLab" width="52" height="52" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/vercel/FFFFFF" title="Vercel" alt="Vercel" width="48" height="48" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/vercel/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/vercel/09090B" /><img src="https://cdn.simpleicons.org/vercel/FFFFFF" title="Vercel" alt="Vercel" width="48" height="48" /></picture>
 </p>
 
 <br />
