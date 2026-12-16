@@ -43,7 +43,11 @@
   <img alt="Frontend Frameworks & Libraries" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cbootstrap%2Celectron&theme=dark" />
 </picture>
 
-<sub>Ant Design · TanStack Query &amp; Virtual · Zustand · Thymeleaf</sub>
+<p>
+  <img src="https://cdn.simpleicons.org/antdesign/0170FE" alt="Ant Design" title="Ant Design" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/reactquery/FF4154" alt="TanStack Query" title="TanStack Query" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/thymeleaf/005F0F" alt="Thymeleaf" title="Thymeleaf" height="34" />
+</p>
 
 #### Backend & Databases
 
@@ -53,7 +57,12 @@
   <img alt="Backend & Databases" src="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cprisma%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Ckafka&theme=dark" />
 </picture>
 
-<sub>Spring Cloud · Spring Security · Fastify · Kong Gateway · ScyllaDB · MinIO</sub>
+<p>
+  <img src="https://cdn.simpleicons.org/fastify/FFFFFF" alt="Fastify" title="Fastify" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/kong/003459" alt="Kong Gateway" title="Kong Gateway" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/scylladb/57D2E5" alt="ScyllaDB" title="ScyllaDB" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/minio/C72E49" alt="MinIO" title="MinIO" height="34" />
+</p>
 
 #### DevTools
 
@@ -63,7 +72,11 @@
   <img alt="DevTools" src="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cgradle%2Cpostman%2Cidea%2Cpycharm%2Cclion%2Cwebstorm%2Candroidstudio%2Cvscode%2Cfigma&perline=6&theme=dark" />
 </picture>
 
-<sub>DataGrip · JUnit 5 · Swagger / OpenAPI</sub>
+<p>
+  <img src="https://cdn.simpleicons.org/datagrip/22D88F" alt="DataGrip" title="DataGrip" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/junit5/25A162" alt="JUnit 5" title="JUnit 5" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/swagger/85EA2D" alt="Swagger" title="Swagger / OpenAPI" height="34" />
+</p>
 
 #### Platforms & Infrastructure
 
@@ -73,7 +86,11 @@
   <img alt="Platforms & Infrastructure" src="https://skillicons.dev/icons?i=cloudflare%2Cnginx%2Cgithub%2Cgitlab%2Cvercel&theme=dark" />
 </picture>
 
-<sub>Render · Cloudinary · LiveKit</sub>
+<p>
+  <img src="https://cdn.simpleicons.org/render/46E3B7" alt="Render" title="Render" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/cloudinary/3448C5" alt="Cloudinary" title="Cloudinary" height="34" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/livekit/FFFFFF" alt="LiveKit" title="LiveKit" height="34" />
+</p>
 
 </div>
 
