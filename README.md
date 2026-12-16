@@ -97,9 +97,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-dashboard-dark.svg?v=1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-dashboard-light.svg?v=1" />
-  <img alt="GitHub Analytics & Contribution Activity" src="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-dashboard-dark.svg?v=1" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-dashboard-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-dashboard-light.svg?v=2" />
+  <img alt="GitHub Analytics & Contribution Activity" src="https://raw.githubusercontent.com/KienPhan1109/KienPhan1109/output/github-dashboard-dark.svg?v=2" width="100%" />
 </picture>
 
 </div>

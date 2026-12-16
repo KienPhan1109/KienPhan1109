@@ -444,19 +444,19 @@ function renderUnifiedDashboard(themeName, grid, cols, sim, data) {
   const width = Math.max(850, gridW + PAD_X * 2);
   const gridOriginX = (width - gridW) / 2;
 
-  // Vertical layout coordinates
-  const kpiDivTop = 26;
-  const kpiDivBot = 104;
-  const hr1Y = 122;
-  const langTitleY = 144;
-  const barY = 155;
+  // Generous, airy vertical layout coordinates
+  const kpiDivTop = 30;
+  const kpiDivBot = 98;
+  const hr1Y = 124;
+  const langTitleY = 152;
+  const barY = 166;
   const barH = 8;
-  const langLegendY = 186;
-  const hr2Y = 206;
-  const snakeTitleY = 228;
-  const gridOriginY = 240;
-  const footerY = gridOriginY + gridH + 22;
-  const height = footerY + 14;
+  const langLegendY = 198;
+  const hr2Y = 224;
+  const snakeTitleY = 252;
+  const gridOriginY = 268;
+  const footerY = gridOriginY + gridH + 28;
+  const height = footerY + 18;
 
   const { totalContributions, streaks, languages } = data;
   const totalFormatted = totalContributions.toLocaleString("en-US");
@@ -576,40 +576,36 @@ function renderUnifiedDashboard(themeName, grid, cols, sim, data) {
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${th.bg}" stroke="${th.border}" stroke-width="1"/>
   <line x1="12" y1="0.75" x2="${width - 12}" y2="0.75" stroke="url(#rim)" stroke-width="1"/>
 
-  <!-- SECTION 1: 4 Equal-Height Aligned KPI Columns (all labels at y=83, subtitles at y=100) -->
+  <!-- SECTION 1: 4 Minimalist Equal-Height KPI Columns (zero redundant subtitles) -->
   <!-- Col 1 -->
-  <text x="${cx1}" y="54" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="${th.textPrimary}">${totalFormatted}</text>
-  <text x="${cx1}" y="83" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="${th.textSecondary}">Total Contributions</text>
-  <text x="${cx1}" y="100" text-anchor="middle" class="mono" font-size="10.5" fill="${th.textMuted}">@${USERNAME}</text>
+  <text x="${cx1}" y="60" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="${th.textPrimary}">${totalFormatted}</text>
+  <text x="${cx1}" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="${th.textMuted}">Contributions</text>
 
   <line x1="${colW}" y1="${kpiDivTop}" x2="${colW}" y2="${kpiDivBot}" stroke="${th.divider}" stroke-width="1"/>
 
-  <!-- Col 2: Current Streak (ring centered at y=45, radius 20 so bottom=65, matching label y=83!) -->
-  <circle cx="${cx2}" cy="45" r="20" stroke="${th.ringTrack}" stroke-width="3.2"/>
-  <circle cx="${cx2}" cy="45" r="20" stroke="${th.accent}" stroke-width="3.2" stroke-dasharray="104 126" stroke-linecap="round" transform="rotate(-90 ${cx2} 45)"/>
-  <text x="${cx2}" y="52" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="${th.textPrimary}">${streaks.currentStreak}</text>
-  <text x="${cx2}" y="83" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="${th.accent}">Current Streak</text>
-  <text x="${cx2}" y="100" text-anchor="middle" class="mono" font-size="10.5" fill="${th.textMuted}">${curRange}</text>
+  <!-- Col 2: Current Streak -->
+  <circle cx="${cx2}" cy="50" r="20" stroke="${th.ringTrack}" stroke-width="3.2"/>
+  <circle cx="${cx2}" cy="50" r="20" stroke="${th.accent}" stroke-width="3.2" stroke-dasharray="104 126" stroke-linecap="round" transform="rotate(-90 ${cx2} 50)"/>
+  <text x="${cx2}" y="57" text-anchor="middle" class="sans" font-size="20" font-weight="800" fill="${th.textPrimary}">${streaks.currentStreak}</text>
+  <text x="${cx2}" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="${th.accent}">Current Streak</text>
 
   <line x1="${colW * 2}" y1="${kpiDivTop}" x2="${colW * 2}" y2="${kpiDivBot}" stroke="${th.divider}" stroke-width="1"/>
 
   <!-- Col 3 -->
-  <text x="${cx3}" y="54" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="${th.textPrimary}">${streaks.longest}</text>
-  <text x="${cx3}" y="83" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="${th.textSecondary}">Longest Streak</text>
-  <text x="${cx3}" y="100" text-anchor="middle" class="mono" font-size="10.5" fill="${th.textMuted}">${longRange}</text>
+  <text x="${cx3}" y="60" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="${th.textPrimary}">${streaks.longest}</text>
+  <text x="${cx3}" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="${th.textMuted}">Longest Streak</text>
 
   <line x1="${colW * 3}" y1="${kpiDivTop}" x2="${colW * 3}" y2="${kpiDivBot}" stroke="${th.divider}" stroke-width="1"/>
 
   <!-- Col 4 -->
-  <text x="${cx4}" y="54" text-anchor="middle" class="sans" font-size="30" font-weight="800" fill="${th.accent}">${streaks.activeDays}</text>
-  <text x="${cx4}" y="83" text-anchor="middle" class="sans" font-size="12" font-weight="600" fill="${th.textSecondary}">Active Days</text>
-  <text x="${cx4}" y="100" text-anchor="middle" class="mono" font-size="10.5" fill="${th.textMuted}">Last 12 months</text>
+  <text x="${cx4}" y="60" text-anchor="middle" class="sans" font-size="32" font-weight="800" fill="${th.accent}">${streaks.activeDays}</text>
+  <text x="${cx4}" y="90" text-anchor="middle" class="sans" font-size="12" font-weight="500" fill="${th.textMuted}">Active Days</text>
 
   <!-- Divider 1 -->
   <line x1="${PAD_X}" y1="${hr1Y}" x2="${width - PAD_X}" y2="${hr1Y}" stroke="${th.divider}" stroke-width="1"/>
 
-  <!-- SECTION 2: Most Used Languages -->
-  <text x="${barX}" y="${langTitleY}" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.06em" fill="${th.textMuted}">MOST USED LANGUAGES (PUBLIC REPOS)</text>
+  <!-- SECTION 2: Languages -->
+  <text x="${barX}" y="${langTitleY}" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="${th.textMuted}">LANGUAGES</text>
   <rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="4" fill="${th.ringTrack}"/>
   <g clip-path="url(#langBarClip)">${barSegments.join("")}</g>
   <g>${langLegend}</g>
@@ -617,17 +613,15 @@ function renderUnifiedDashboard(themeName, grid, cols, sim, data) {
   <!-- Divider 2 -->
   <line x1="${PAD_X}" y1="${hr2Y}" x2="${width - PAD_X}" y2="${hr2Y}" stroke="${th.divider}" stroke-width="1"/>
 
-  <!-- SECTION 3: Contribution Activity (Subtitle inside the same card) -->
-  <text x="${PAD_X}" y="${snakeTitleY}" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.06em" fill="${th.textMuted}">CONTRIBUTION ACTIVITY</text>
-  <text x="${width - PAD_X}" y="${snakeTitleY}" text-anchor="end" class="mono" font-size="10" fill="${th.textMuted}">${sim.eatenCount} active days</text>
+  <!-- SECTION 3: Contribution Activity -->
+  <text x="${PAD_X}" y="${snakeTitleY}" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="${th.textMuted}">CONTRIBUTION ACTIVITY</text>
 
   <g>${cellEls.join("")}</g>
   <g>${segEls.join("")}</g>
 
-  <!-- Footer progress bar & emerald legend -->
+  <!-- Minimalist Footer: progress bar & emerald legend only -->
   <rect x="${PAD_X}" y="${footerY - 6}" width="180" height="3" rx="1.5" fill="${th.progressTrack}"/>
   <rect class="prog-bar" x="${PAD_X}" y="${footerY - 6}" width="180" height="3" rx="1.5" fill="${th.progressFill}"/>
-  <text x="${PAD_X + 190}" y="${footerY - 1.5}" class="mono" font-size="9.5" fill="${th.textMuted}">@${USERNAME}</text>
 
   <text x="${legendStartX - 8}" y="${footerY - 1.5}" text-anchor="end" class="mono" font-size="9.5" fill="${th.textMuted}">Less</text>
   ${th.levels
