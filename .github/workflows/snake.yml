@@ -24,8 +24,10 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Generate Vercel Monochrome Growing Snake SVGs
-        run: node scripts/generate-growing-snake.mjs
+      - name: Generate Growing Snake & GitHub Analytics SVGs
+        run: |
+          node scripts/generate-growing-snake.mjs
+          node scripts/generate-analytics.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
