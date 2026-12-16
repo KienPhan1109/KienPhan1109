@@ -25,74 +25,88 @@
 
 ### Technology Stack
 
-<div align="center">
-
 #### Programming Languages
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Cpy%2Cgo%2Cc%2Chtml%2Ccss&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Cpy%2Cgo%2Cc%2Chtml%2Ccss&theme=light" />
-  <img alt="Programming Languages" src="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Cpy%2Cgo%2Cc%2Chtml%2Ccss&theme=dark" />
-</picture>
+<table align="center">
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" title="Java" alt="Java" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" title="Go" alt="Go" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" title="C" alt="C" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="40" height="40" /></td>
+  </tr>
+</table>
 
 #### Frontend Frameworks & Libraries
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cbootstrap%2Celectron&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cbootstrap%2Celectron&theme=light" />
-  <img alt="Frontend Frameworks & Libraries" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cbootstrap%2Celectron&theme=dark" />
-</picture>
-
-<p>
-  <img src="https://cdn.simpleicons.org/antdesign/0170FE" alt="Ant Design" title="Ant Design" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/reactquery/FF4154" alt="TanStack Query" title="TanStack Query" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/thymeleaf/005F0F" alt="Thymeleaf" title="Thymeleaf" height="34" />
-</p>
+<table align="center">
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" title="Vite" alt="Vite" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" title="Bootstrap" alt="Bootstrap" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/antdesign/antdesign-original.svg" title="Ant Design" alt="Ant Design" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" title="Electron" alt="Electron" width="40" height="40" /></td>
+  </tr>
+</table>
 
 #### Backend & Databases
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cprisma%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Ckafka&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cprisma%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Ckafka&theme=light" />
-  <img alt="Backend & Databases" src="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cprisma%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Ckafka&theme=dark" />
-</picture>
-
-<p>
-  <img src="https://cdn.simpleicons.org/fastify/FFFFFF" alt="Fastify" title="Fastify" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/kong/003459" alt="Kong Gateway" title="Kong Gateway" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/scylladb/57D2E5" alt="ScyllaDB" title="ScyllaDB" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/minio/C72E49" alt="MinIO" title="MinIO" height="34" />
-</p>
+<table align="center">
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" title="Spring Boot" alt="Spring Boot" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastify/fastify-original.svg" title="Fastify" alt="Fastify" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" title="Prisma" alt="Prisma" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="MySQL" alt="MySQL" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" title="Redis" alt="Redis" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rabbitmq/rabbitmq-original.svg" title="RabbitMQ" alt="RabbitMQ" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" title="Apache Kafka" alt="Apache Kafka" width="40" height="40" /></td>
+  </tr>
+</table>
 
 #### DevTools
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cgradle%2Cpostman%2Cidea%2Cpycharm%2Cclion%2Cwebstorm%2Candroidstudio%2Cvscode%2Cfigma&perline=6&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cgradle%2Cpostman%2Cidea%2Cpycharm%2Cclion%2Cwebstorm%2Candroidstudio%2Cvscode%2Cfigma&perline=6&theme=light" />
-  <img alt="DevTools" src="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cgradle%2Cpostman%2Cidea%2Cpycharm%2Cclion%2Cwebstorm%2Candroidstudio%2Cvscode%2Cfigma&perline=6&theme=dark" />
-</picture>
-
-<p>
-  <img src="https://cdn.simpleicons.org/datagrip/22D88F" alt="DataGrip" title="DataGrip" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/junit5/25A162" alt="JUnit 5" title="JUnit 5" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/swagger/85EA2D" alt="Swagger" title="Swagger / OpenAPI" height="34" />
-</p>
+<table align="center">
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" title="Docker" alt="Docker" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" title="GitHub Actions" alt="GitHub Actions" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original.svg" title="Gradle" alt="Gradle" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" title="Postman" alt="Postman" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/junit/junit-original.svg" title="JUnit" alt="JUnit" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swagger/swagger-original.svg" title="Swagger / OpenAPI" alt="Swagger" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="40" height="40" /></td>
+  </tr>
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" title="IntelliJ IDEA" alt="IntelliJ IDEA" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pycharm/pycharm-original.svg" title="PyCharm" alt="PyCharm" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clion/clion-original.svg" title="CLion" alt="CLion" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webstorm/webstorm-original.svg" title="WebStorm" alt="WebStorm" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/datagrip/datagrip-original.svg" title="DataGrip" alt="DataGrip" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/androidstudio/androidstudio-original.svg" title="Android Studio" alt="Android Studio" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="40" height="40" /></td>
+    <td></td>
+  </tr>
+</table>
 
 #### Platforms & Infrastructure
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cnginx%2Cgithub%2Cgitlab%2Cvercel&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cnginx%2Cgithub%2Cgitlab%2Cvercel&theme=light" />
-  <img alt="Platforms & Infrastructure" src="https://skillicons.dev/icons?i=cloudflare%2Cnginx%2Cgithub%2Cgitlab%2Cvercel&theme=dark" />
-</picture>
-
-<p>
-  <img src="https://cdn.simpleicons.org/render/46E3B7" alt="Render" title="Render" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/cloudinary/3448C5" alt="Cloudinary" title="Cloudinary" height="34" />&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/livekit/FFFFFF" alt="LiveKit" title="LiveKit" height="34" />
-</p>
-
-</div>
+<table align="center">
+  <tr>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" title="Cloudflare" alt="Cloudflare" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" title="Nginx" alt="Nginx" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitlab/gitlab-original.svg" title="GitLab" alt="GitLab" width="40" height="40" /></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" title="Vercel" alt="Vercel" width="40" height="40" /></td>
+  </tr>
+</table>
 
 <br />
 
