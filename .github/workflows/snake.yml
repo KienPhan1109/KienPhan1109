@@ -24,10 +24,8 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Generate Growing Snake & GitHub Analytics SVGs
-        run: |
-          node scripts/generate-growing-snake.mjs
-          node scripts/generate-analytics.mjs
+      - name: Generate Unified GitHub Dashboard (Analytics + Growing Snake)
+        run: node scripts/generate-dashboard.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
