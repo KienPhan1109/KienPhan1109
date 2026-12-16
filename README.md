@@ -1,16 +1,15 @@
+<div align="center">
+  <img src="./assets/banner.png" alt="Hi, I'm Kien Phan" width="100%" />
+</div>
+
+### About me
+
 <table width="100%">
-  <tr>
-    <td colspan="2" align="center">
-      <img src="./assets/banner.png" alt="Hi, I'm Kien Phan" width="100%" />
-    </td>
-  </tr>
   <tr>
     <td width="33%" align="center" valign="middle">
       <img src="./assets/about.png" alt="Kien Phan" width="100%" />
     </td>
     <td width="67%" valign="middle">
-
-### About me
 
 - Hi, I'm **Phan Trung Kien** (**Kien Phan**), a Software Engineering student at **PTIT (Ho Chi Minh City Campus)**.
 - I enjoy designing distributed **Microservices**, Zero-Trust API Gateways, low-latency **Redis / RabbitMQ** pipelines, and fast **React + TypeScript** web apps.
