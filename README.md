@@ -27,11 +27,53 @@
 
 <div align="center">
 
+#### Programming Languages
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cjs%2Cgo%2Creact%2Cvite%2Cpostgres%2Cmysql%2Credis%2Crabbitmq%2Cprisma%2Cdocker%2Cnginx%2Ccloudflare%2Cgithubactions%2Cgit&perline=9&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cjs%2Cgo%2Creact%2Cvite%2Cpostgres%2Cmysql%2Credis%2Crabbitmq%2Cprisma%2Cdocker%2Cnginx%2Ccloudflare%2Cgithubactions%2Cgit&perline=9&theme=light" />
-  <img alt="Technology Stack" src="https://skillicons.dev/icons?i=java%2Cspring%2Cnodejs%2Cts%2Cjs%2Cgo%2Creact%2Cvite%2Cpostgres%2Cmysql%2Credis%2Crabbitmq%2Cprisma%2Cdocker%2Cnginx%2Ccloudflare%2Cgithubactions%2Cgit&perline=9&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Cpy%2Cgo%2Cc%2Chtml%2Ccss&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Cpy%2Cgo%2Cc%2Chtml%2Ccss&theme=light" />
+  <img alt="Programming Languages" src="https://skillicons.dev/icons?i=java%2Cts%2Cjs%2Cpy%2Cgo%2Cc%2Chtml%2Ccss&theme=dark" />
 </picture>
+
+#### Frontend Frameworks & Libraries
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cbootstrap%2Celectron&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cbootstrap%2Celectron&theme=light" />
+  <img alt="Frontend Frameworks & Libraries" src="https://skillicons.dev/icons?i=react%2Cnextjs%2Cvite%2Ctailwind%2Cbootstrap%2Celectron&theme=dark" />
+</picture>
+
+<sub>Ant Design · TanStack Query &amp; Virtual · Zustand · Thymeleaf</sub>
+
+#### Backend & Databases
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cprisma%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Ckafka&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cprisma%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Ckafka&theme=light" />
+  <img alt="Backend & Databases" src="https://skillicons.dev/icons?i=spring%2Cnodejs%2Cprisma%2Cpostgres%2Cmysql%2Cmongodb%2Credis%2Crabbitmq%2Ckafka&theme=dark" />
+</picture>
+
+<sub>Spring Cloud · Spring Security · Fastify · Kong Gateway · ScyllaDB · MinIO</sub>
+
+#### DevTools
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cgradle%2Cpostman%2Cidea%2Cpycharm%2Cclion%2Cwebstorm%2Candroidstudio%2Cvscode%2Cfigma&perline=6&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cgradle%2Cpostman%2Cidea%2Cpycharm%2Cclion%2Cwebstorm%2Candroidstudio%2Cvscode%2Cfigma&perline=6&theme=light" />
+  <img alt="DevTools" src="https://skillicons.dev/icons?i=docker%2Cgit%2Cgithubactions%2Cgradle%2Cpostman%2Cidea%2Cpycharm%2Cclion%2Cwebstorm%2Candroidstudio%2Cvscode%2Cfigma&perline=6&theme=dark" />
+</picture>
+
+<sub>DataGrip · JUnit 5 · Swagger / OpenAPI</sub>
+
+#### Platforms & Infrastructure
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cnginx%2Cgithub%2Cgitlab%2Cvercel&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cloudflare%2Cnginx%2Cgithub%2Cgitlab%2Cvercel&theme=light" />
+  <img alt="Platforms & Infrastructure" src="https://skillicons.dev/icons?i=cloudflare%2Cnginx%2Cgithub%2Cgitlab%2Cvercel&theme=dark" />
+</picture>
+
+<sub>Render · Cloudinary · LiveKit</sub>
 
 </div>
 
